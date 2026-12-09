@@ -1,0 +1,11 @@
+.DS_Store
+/build/
+/dist/
+/bin/
+/calibration/
+/recordings/
+*.bin
+*.dylib
+*.u16le
+*.log
+__pycache__/
